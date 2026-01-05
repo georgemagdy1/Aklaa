@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Akla</title>
+    <link rel="stylesheet" href="auth.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-left">
+            <div class="auth-header">
+                <h2 onclick="location.href='index.html'" style="cursor: pointer;">🍽️ AKLA</h2>
+            </div>
+            <div class="auth-content">
+                <h1>Create Account</h1>
+                <p class="subtitle">Join Akla and start saving today!</p>
+                
+                <form class="auth-form" id="registerForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">👤 First Name</label>
+                            <input type="text" id="firstName" placeholder="First name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="lastName">👤 Last Name</label>
+                            <input type="text" id="lastName" placeholder="Last name" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">📧 Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">📱 Phone Number</label>
+                        <input type="tel" id="phone" placeholder="+20 123 456 7890" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">🔒 Password</label>
+                        <input type="password" id="password" placeholder="Create a password" required>
+                        <small>At least 8 characters</small>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="confirmPassword">🔒 Confirm Password</label>
+                        <input type="password" id="confirmPassword" placeholder="Confirm your password" required>
+                    </div>
+                    
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="terms" required>
+                            <span>I agree to the <a href="#">Terms & Conditions</a></span>
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Create Account</button>
+                    
+                    <div class="divider">
+                        <span>OR</span>
+                    </div>
+                    
+                    <button type="button" class="btn btn-social btn-google">
+                        <span>🌐</span> Sign up with Google
+                    </button>
+                    
+                    <button type="button" class="btn btn-social btn-facebook">
+                        <span>📘</span> Sign up with Facebook
+                    </button>
+                    
+                    <p class="auth-footer">
+                        Already have an account? 
+                        <a href="login.html">Login</a>
+                    </p>
+                </form>
+            </div>
+        </div>
+        
+        <div class="auth-right">
+            <div class="auth-illustration">
+                <div class="floating-element element-1">🍕</div>
+                <div class="floating-element element-2">🍔</div>
+                <div class="floating-element element-3">🍱</div>
+                <div class="auth-text">
+                    <h2>Why Join Akla?</h2>
+                    <p>Be part of a community that's making a difference in fighting food waste and hunger.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <span>✓</span>
+                            <p>Access to 50+ Restaurants</p>
+                        </div>
+                        <div class="feature">
+                            <span>✓</span>
+                            <p>Save Up to 70% on Meals</p>
+                        </div>
+                        <div class="feature">
+                            <span>✓</span>
+                            <p>Exclusive Deals & Offers</p>
+                        </div>
+                        <div class="feature">
+                            <span>✓</span>
+                            <p>Contribute to Sustainability</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="auth.js"></script>
+</body>
+</html>
